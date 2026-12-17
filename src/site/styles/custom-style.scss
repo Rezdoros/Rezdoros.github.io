@@ -1,13 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+
 body {
-    /***
-      ADD YOUR CUSTOM STYLING HERE. (INSIDE THE body {...} section.)
-      IT WILL TAKE PRECEDENCE OVER THE STYLING IN THE STYLE.CSS FILE.
-   ***/
-    //  background-color: white;
-    //  .content {
-    //   font-size: 14px;
-    //  }
-    //  h1 {
-    //   color: black;
-    //  }
+  direction: rtl;
+  text-align: right;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, li, a, td, th, input {
+  font-family: 'Vazirmatn', Tahoma, sans-serif !important;
+}
+
+p, li {
+  line-height: 1.9;
+}
+
+pre, code {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
